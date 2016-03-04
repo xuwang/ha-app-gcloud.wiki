@@ -1,6 +1,6 @@
 # Terraform
 
-I used to work on AWS. One day, I thought it's a good idea to giva Google Cloud a try.
+I used to work on AWS. One day, I thought it's a good idea to give Google Cloud a try.
  
 Went to [Network Load Balancing Example ](https://cloud.google.com/compute/docs/load-balancing/network/example) and followed it step by step. Great, it worked!
 
