@@ -10,7 +10,7 @@ Forget the good or bad ideas and experiences gained from the examples, I have a 
 
 Oh man, oh women, in the fear of getting a sky high bill from google, it took me two hours to clean the things up in the midnight.
 
-Constant trying new things, finding better ways to solve problem, or simply fulfill my never ending curiosities is my daily life as a programer, a devOp, and an architect. I need an play ground.
+Constant trying new things, finding better ways to solving problems, or simply fulfill my never ending curiosities is my daily life as a programer, a devOp, and an architect. I need a play ground.
 
 It is great to have a play ground on cloud, it would be super great if there is a play ground guardian who can remember my path, help me to trace back or return to the start point, cleanup the mess I left behind, and ready for me to have a new journey in no time.
 
